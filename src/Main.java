@@ -20,7 +20,8 @@ if (age >= 18){
 }
     }
     public static void task2() {
-int temperature = 12;
+        System.out.println("Task 2");
+        int temperature = 12;
 if (temperature <= 5){
     System.out.println("На улице " + temperature + " градусов, нужно надеть шапку.");
 } else {
@@ -28,7 +29,13 @@ System.out.println("На улице " + temperature + " градусов, мож
 }
     }
     public static void task3() {
-
+        System.out.println("Task 3");
+        int speed = 52;
+if (speed <= 60) {
+   System.out.println("Если скорость " + speed + " то, можно ездить спокойно.");
+} else {
+System.out.println("Если скорость "+ speed + " то, придется заплатить штраф.");
+}
     }
     public static void task4() {
 
