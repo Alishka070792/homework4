@@ -54,11 +54,42 @@ System.out.println("Если скорость "+ speed + " то, придетс�
     }
     public static void task5() {
         System.out.println("Task 5");
+        int childAge = 4;
+        boolean adult = false;
+        if (childAge < 5){
+            System.out.println("Если возраст ребенка равен "+ childAge + ", то он не может кататься на аттракционе.");
+        } else if (childAge >= 5 && childAge < 14) {
+        }if (adult){
+System.out.println("Если возраст ребенка равен "+ childAge + " , то он может кататься на аттракционе, в сопровождении взрослого.");
+        } else {
+            System.out.println("Если возраст ребенка равен "  + childAge + " , то он не может кататься на аттракционе без взрослого.");
+        }  if (childAge > 14){
+System.out.println("Если возраст ребенка равен " + childAge + " ,то он может кататься на аттракционе без взрослого." );
+        }
+
     }
     public static void task6() {
         System.out.println("Task 6");
+        int passengers = 37;
+        if (passengers < 60) {
+System.out.println("Если количество пассажиров " + passengers + " , то в вагоне имеются сидячие места.");
+        }else if (passengers >=60 && passengers < 102) {
+            System.out.println("Если количество пассажиров " + passengers + " , то в вагоне имеются стоячие места.");
+        } else {
+            System.out.println("Если количество пассажиров " + passengers + " , то в вагоне нет свободных мест места.");
+        }
     }
     public static void task7() {
         System.out.println("Task 7");
+        int one = 5;
+        int two = 20;
+        int three = 10;
+        if (one >= two && one >= three){
+            System.out.println(one + " самое большое число.");
+        }else if (two >= one && two >= three){
+            System.out.println( two + " самое большое число.");
+        }else{
+            System.out.println( three + " самое большое число.");
+        }
     }
 }
