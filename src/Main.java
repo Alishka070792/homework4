@@ -38,15 +38,27 @@ System.out.println("Если скорость "+ speed + " то, придетс�
 }
     }
     public static void task4() {
-
+        System.out.println("Task 4");
+        int age2 = 52;
+        if (age2 <= 2){
+            System.out.println("Если возраст человека равен "+ age2 + " , то ему нужно ходить в ясли.");
+        } else if (age2 > 2 && age2 <= 6) {
+            System.out.println("Если возраст человека равен "+ age2 + ", то ему нужно ходить в детский сад.");
+        } else if (age2 >= 7 && age2 <= 17) {
+            System.out.println("Если возраст человека равен "+ age2 + ", то ему нужно ходить в школу.");
+        } else if (age2 >= 18 && age2 <= 24) {
+            System.out.println("Если возраст человека равен "+ age2 + ", то ему нужно ходить в университет.");
+        }else{
+            System.out.println("Если возраст человека равен "+ age2 + ", то ему нужно ходить на работу.");
+        }
     }
     public static void task5() {
-
+        System.out.println("Task 5");
     }
     public static void task6() {
-
+        System.out.println("Task 6");
     }
     public static void task7() {
-
+        System.out.println("Task 7");
     }
 }
