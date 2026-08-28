@@ -54,17 +54,13 @@ System.out.println("Если скорость "+ speed + " то, придетс�
     }
     public static void task5() {
         System.out.println("Task 5");
-        int childAge = 4;
-        boolean adult = false;
+        int childAge = 16;
         if (childAge < 5){
             System.out.println("Если возраст ребенка равен "+ childAge + ", то он не может кататься на аттракционе.");
         } else if (childAge >= 5 && childAge < 14) {
-        }if (adult){
 System.out.println("Если возраст ребенка равен "+ childAge + " , то он может кататься на аттракционе, в сопровождении взрослого.");
         } else {
-            System.out.println("Если возраст ребенка равен "  + childAge + " , то он не может кататься на аттракционе без взрослого.");
-        }  if (childAge > 14){
-System.out.println("Если возраст ребенка равен " + childAge + " ,то он может кататься на аттракционе без взрослого." );
+            System.out.println("Если возраст ребенка равен "  + childAge + " , то он может кататься на аттракционе без взрослого.");
         }
 
     }
